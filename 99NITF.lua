@@ -49,7 +49,7 @@ if not okVora or type(VoraLib) ~= "table" then
 end
 if type(VoraLib.AddTranslations) == "function" then
     VoraLib:AddTranslations({
-        ["Lobby"] = "Lobi"
+        ["Lobby"] = "Lobi",
         ["Main"] = "Utama",
         ["Bring"] = "Bawa Item",
         ["Farm"] = "Farm",
